@@ -270,10 +270,9 @@
 
         <h3>1.2 Automatically Collected Information</h3>
 
-        <p class="list-title">Usage Data:</p>
+        <p class="list-title">Diagnostics and Technical Data:</p>
         <ul>
           <li>Device information (model, operating system version, unique device identifiers)</li>
-          <li>App usage statistics (features accessed, time spent in app)</li>
           <li>Crash reports and error logs</li>
           <li>Performance data</li>
         </ul>
@@ -307,12 +306,11 @@
           <li><strong>Notifications:</strong> Send local reminders for calendar events and outfit planning.</li>
         </ul>
 
-        <h3>2.2 App Improvement</h3>
+        <h3>2.2 Service Improvement</h3>
         <ul>
-          <li><strong>Analytics:</strong> Understand how users interact with the app.</li>
           <li><strong>Bug Fixes:</strong> Identify and resolve technical issues.</li>
-          <li><strong>Performance:</strong> Optimize app performance and user experience.</li>
-          <li><strong>New Features:</strong> Develop and improve features based on usage patterns.</li>
+          <li><strong>Performance:</strong> Monitor reliability and optimize app performance.</li>
+          <li><strong>Stability:</strong> Reduce crashes and improve user experience.</li>
         </ul>
 
         <h3>2.3 Security</h3>
@@ -355,17 +353,17 @@
         <ul>
           <li><strong>Encryption:</strong> All data transmission uses HTTPS/TLS encryption.</li>
           <li><strong>Authentication:</strong> Secure OAuth-based sign-in, including Google Sign-In and <strong>Sign in with Apple</strong>.</li>
-          <li><strong>Access Control:</strong> Role-based access to your data.</li>
+          <li><strong>Access Control:</strong> Authenticated, user-scoped access controls.</li>
           <li><strong>Regular Audits:</strong> Periodic security reviews and updates.</li>
-          <li><strong>Crash Reporting:</strong> Firebase Crashlytics for error monitoring (anonymized).</li>
+          <li><strong>Crash Reporting:</strong> Firebase Crashlytics for error and reliability monitoring.</li>
         </ul>
 
         <h3>3.3 Data Retention</h3>
         <ul>
           <li><strong>Active Accounts:</strong> We retain your data as long as your account is active.</li>
-          <li><strong>Account Deletion:</strong> When you delete your account, we remove your data within 30 days.</li>
+          <li><strong>Account Deletion:</strong> When you delete your account, account records and associated content are marked as deleted and access is removed. Deletion handling and retention are performed according to operational and legal requirements.</li>
           <li><strong>Cached Data:</strong> Local cache is cleared when you log out or uninstall the app.</li>
-          <li><strong>Backups:</strong> Backup data is retained for 90 days for recovery purposes.</li>
+          <li><strong>Backups:</strong> Backup and recovery retention may apply for a limited period.</li>
         </ul>
         <hr />
       </section>
@@ -378,7 +376,7 @@
         <ul>
           <li><strong>Firebase Authentication:</strong> For secure user authentication.</li>
           <li><strong>Firebase Firestore:</strong> For cloud database storage.</li>
-          <li><strong>Firebase Crashlytics:</strong> For crash reporting and analytics.</li>
+          <li><strong>Firebase Crashlytics:</strong> For crash reporting and technical diagnostics.</li>
           <li><strong>Google Sign-In:</strong> For authentication via Google account.</li>
           <li><strong>Google Fonts:</strong> For typography (no personal data collected).</li>
         </ul>
@@ -411,12 +409,11 @@
           </a>
         </p>
 
-        <h3>4.4 Analytics</h3>
+        <h3>4.4 Diagnostics</h3>
         <ul>
-          <li>We use Firebase Analytics to understand app usage.</li>
-          <li><strong>Data collected:</strong> App opens, feature usage, screen views.</li>
-          <li><strong>Anonymization:</strong> Analytics data is aggregated and anonymized.</li>
-          <li><strong>Opt-out:</strong> You can disable analytics in device settings.</li>
+          <li>We use Firebase Crashlytics to identify crashes and stability issues.</li>
+          <li><strong>Data collected:</strong> Crash logs, error context, and technical diagnostics.</li>
+          <li><strong>Purpose:</strong> Reliability monitoring, troubleshooting, and app improvement.</li>
         </ul>
         <hr />
       </section>
@@ -479,7 +476,6 @@
         <h3>6.3 Opt-Out Rights</h3>
         <ul>
           <li><strong>Notifications:</strong> Disable local notifications in app settings.</li>
-          <li><strong>Analytics:</strong> Opt out via device settings.</li>
           <li><strong>Emails:</strong> Unsubscribe from marketing emails (if applicable).</li>
         </ul>
 
@@ -536,7 +532,7 @@
         </p>
         <ul>
           <li>We use local storage for app preferences.</li>
-          <li>Firebase Analytics uses identifiers for analytics.</li>
+          <li>We use technical diagnostics (for example, crash reporting) to maintain reliability and security.</li>
           <li>You can reset your advertising ID in device settings.</li>
         </ul>
         <hr />
@@ -591,9 +587,8 @@
       <section id="compliance">
         <h2>13. Compliance and Certifications</h2>
         <ul>
-          <li><strong>GDPR Compliant:</strong> European Union General Data Protection Regulation.</li>
-          <li><strong>CCPA Compliant:</strong> California Consumer Privacy Act.</li>
-          <li><strong>COPPA Compliant:</strong> Children's Online Privacy Protection Act.</li>
+          <li><strong>Privacy Law Alignment:</strong> We are committed to supporting applicable privacy laws, including GDPR and CCPA requirements where applicable.</li>
+          <li><strong>Children's Data:</strong> We design our services to avoid knowingly collecting data from children under the applicable age threshold.</li>
           <li><strong>Firebase/Google Cloud:</strong> SOC 2, ISO 27001 certified.</li>
         </ul>
         <hr />
@@ -618,7 +613,7 @@
           <div class="summary-grid">
             <div class="summary-item">
               <span class="summary-label">What We Collect</span>
-              Account info, wardrobe data, photos, usage data.
+              Account info, wardrobe data, photos, and technical diagnostics.
             </div>
             <div class="summary-item">
               <span class="summary-label">Why We Collect It</span>
